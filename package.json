@@ -1,0 +1,19 @@
+{
+  "name": "modified-material-shaders",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  },
+  "dependencies": {
+    "lil-gui": "^0.20.0",
+    "three": "^0.178.0",
+    "vite-plugin-glsl": "^1.5.1"
+  }
+}
